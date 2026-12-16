@@ -1,25 +1,36 @@
 
-# Data Analytics Portfolio
+# Hi, I'm Remas Dajah 👋
 
-Hi! I'm Remas, a Data Science & Artificial Intelligence graduate.
+Data Science & Artificial Intelligence Graduate
 
-I'm building my skills in Data Analytics and exploring how data can help businesses make better decisions.
+I'm a Data Science & AI graduate with an interest in Data Analytics, Machine Learning, and transforming data into meaningful insights.
 
-## Skills
-- Python
-- SQL
-- Microsoft Excel
-- Power BI (Learning)
+I enjoy working with data, exploring patterns, building analytical solutions, and developing AI-powered applications.
 
-## Projects
-Coming Soon!
+## Technical Skills
 
-## Currently Learning
-- Data Cleaning
-- Exploratory Data Analysis (EDA)
+- **Programming:** Python, SQL
+- **Data Analysis:** Data Cleaning, Exploratory Data Analysis (EDA), Data Visualization
+- **Tools:** Microsoft Excel, Pandas, NumPy, Power BI
+- **Machine Learning:** Machine Learning, Deep Learning, CNN
+- **Other:** Streamlit, Data Reporting
+
+## Featured Projects
+
+### 👁️ EyeScan AI
+AI-powered ophthalmology project using Convolutional Neural Networks (CNN) for image classification.
+
+### 📊 Sales Forecasting Prediction
+A machine learning project focused on analyzing sales data and predicting future sales trends.
+
+## Areas of Interest
+
+- Data Analytics & Business Intelligence
+- Machine Learning & Artificial Intelligence
 - Data Visualization
-- SQL Queries
-- Business Intelligence
+- Predictive Analytics
 
-## Contact
-- GitHub: [@Remasdajah](https://github.com/Remasdajah)
+## Connect With Me
+
+- **GitHub:** [@Remasdajah](https://github.com/Remasdajah)
+
